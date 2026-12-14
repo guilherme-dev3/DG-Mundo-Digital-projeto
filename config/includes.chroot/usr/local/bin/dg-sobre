@@ -1,0 +1,3 @@
+#!/bin/bash
+kdialog --title "Sobre o DG Mundo Digital" --icon dg-mundo-digital --msgbox \
+"<h2>DG Mundo Digital 1.0</h2><p>Sistema leve com visual moderno, baseado em Debian 13 e KDE Plasma.</p><p>Programas do Windows (.exe) abrem pelo Wine.</p>"

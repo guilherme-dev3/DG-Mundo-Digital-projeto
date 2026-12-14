@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Sobre o DG Mundo Digital
+Comment=Informações do sistema DG Mundo Digital
+Exec=/usr/local/bin/dg-sobre
+Icon=dg-mundo-digital
+Categories=System;

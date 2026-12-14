@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "DG Mundo Digital"
+            }
+        ],
+        "Description": "Visual do DG Mundo Digital: barra de tarefas centralizada estilo Windows 11, tema escuro e destaque ciano",
+        "Id": "br.com.dgmundodigital.desktop",
+        "License": "GPL-2.0+",
+        "Name": "DG Mundo Digital",
+        "Version": "1.0"
+    },
+    "X-Plasma-APIVersion": "2"
+}

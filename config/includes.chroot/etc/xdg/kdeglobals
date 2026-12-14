@@ -1,0 +1,10 @@
+[KDE]
+LookAndFeelPackage=br.com.dgmundodigital.desktop
+SingleClick=false
+
+[General]
+ColorScheme=BreezeDark
+AccentColor=34,211,238
+
+[Icons]
+Theme=breeze-dark

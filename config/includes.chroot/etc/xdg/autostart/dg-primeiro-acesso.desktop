@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=DG Mundo Digital — primeiro acesso
+Exec=/usr/local/bin/dg-primeiro-acesso
+OnlyShowIn=KDE;
+X-KDE-autostart-phase=2
+NoDisplay=true
