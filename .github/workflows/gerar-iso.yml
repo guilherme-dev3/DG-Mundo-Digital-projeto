@@ -1,0 +1,54 @@
+name: Gerar ISO DG Mundo Digital
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  iso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: Baixar o projeto
+        uses: actions/checkout@v4
+
+      - name: Achar a pasta do projeto
+        run: |
+          BUILD=$(find . -name build.sh -not -path './.git/*' | head -n1)
+          if [ -z "$BUILD" ]; then echo "ERRO: build.sh não encontrado no repositório"; exit 1; fi
+          echo "PROJ=$(dirname "$BUILD")" >> "$GITHUB_ENV"
+          echo "Projeto em: $(dirname "$BUILD")"
+
+      - name: Liberar espaço em disco
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          sudo docker image prune --all --force || true
+          df -h /
+
+      - name: Gerar a ISO (Debian 13 em container)
+        run: |
+          cd "$PROJ"
+          chmod +x build.sh config/hooks/normal/*.hook.chroot config/includes.chroot/usr/local/bin/* || true
+          sudo docker run --rm --privileged \
+            -v "$PWD":/build -w /build debian:trixie \
+            bash -c "apt-get update && \
+                     DEBIAN_FRONTEND=noninteractive apt-get install -y live-build debootstrap xorriso squashfs-tools mtools dosfstools && \
+                     bash ./build.sh"
+
+      - name: Enviar ISO
+        uses: actions/upload-artifact@v4
+        with:
+          name: DG-Mundo-Digital-ISO
+          path: |
+            **/saida/*.iso
+            **/saida/*.sha256
+          compression-level: 0
+          retention-days: 14
+
+      - name: Enviar log (se der erro)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-da-build
+          path: '**/build.log'
