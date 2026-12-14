@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bg" cx="0.62" cy="0.45" r="0.9">
+      <stop offset="0" stop-color="#0E3A5C"/>
+      <stop offset="0.55" stop-color="#0A1F3A"/>
+      <stop offset="1" stop-color="#050B18"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <clipPath id="globe"><circle cx="1240" cy="500" r="330"/></clipPath>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <circle cx="1240" cy="500" r="560" fill="url(#glow)"/>
+  <g clip-path="url(#globe)" fill="none" stroke="#67E8F9" stroke-width="1.6" stroke-opacity="0.45">
+    <ellipse cx="1240" cy="500" rx="60" ry="330"/>
+    <ellipse cx="1240" cy="500" rx="130" ry="330"/>
+    <ellipse cx="1240" cy="500" rx="200" ry="330"/>
+    <ellipse cx="1240" cy="500" rx="270" ry="330"/>
+    <line x1="1240" y1="170" x2="1240" y2="830"/>
+    <ellipse cx="1240" cy="500" rx="330" ry="40"/>
+    <ellipse cx="1240" cy="380" rx="310" ry="34"/>
+    <ellipse cx="1240" cy="620" rx="310" ry="34"/>
+    <ellipse cx="1240" cy="270" rx="230" ry="24"/>
+    <ellipse cx="1240" cy="730" rx="230" ry="24"/>
+  </g>
+  <circle cx="1240" cy="500" r="330" fill="none" stroke="url(#ring)" stroke-width="3" stroke-opacity="0.9"/>
+  <ellipse cx="1240" cy="500" rx="470" ry="120" fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.35" transform="rotate(-18 1240 500)"/>
+  <ellipse cx="1240" cy="500" rx="420" ry="90" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.25" transform="rotate(24 1240 500)"/>
+  <g fill="#A5F3FC">
+    <circle cx="1022" cy="318" r="5"/><circle cx="1418" cy="290" r="4"/><circle cx="1505" cy="560" r="5"/>
+    <circle cx="1110" cy="700" r="4"/><circle cx="1330" cy="760" r="5"/><circle cx="960" cy="520" r="4"/>
+    <circle cx="1665" cy="430" r="4"/><circle cx="820" cy="610" r="3"/>
+  </g>
+  <g stroke="#A5F3FC" stroke-opacity="0.3" stroke-width="1.2">
+    <line x1="1022" y1="318" x2="1418" y2="290"/><line x1="1418" y1="290" x2="1505" y2="560"/>
+    <line x1="1505" y1="560" x2="1330" y2="760"/><line x1="1330" y1="760" x2="1110" y2="700"/>
+    <line x1="1110" y1="700" x2="960" y2="520"/><line x1="960" y1="520" x2="1022" y2="318"/>
+    <line x1="1505" y1="560" x2="1665" y2="430"/><line x1="960" y1="520" x2="820" y2="610"/>
+  </g>
+  <text x="140" y="470" font-family="Poppins" font-weight="700" font-size="96" fill="#FFFFFF" letter-spacing="-2">DG</text>
+  <text x="140" y="560" font-family="Poppins" font-weight="600" font-size="64" fill="#FFFFFF">Mundo Digital</text>
+  <rect x="142" y="596" width="96" height="6" rx="3" fill="#22D3EE"/>
+</svg>
